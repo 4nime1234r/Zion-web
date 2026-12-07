@@ -62,8 +62,12 @@ Zion es una app para comunidades y chat en tiempo real: servidores, canales, voz
 - Idioma de la app, con traducciones que propone la comunidad y revisa el equipo de Zion.
 - Atajos de teclado.
 
+### Beta / Desarrollo
+- Se activa en Ajustes › Acerca de: catálogo de Temas.
+
 ### Equipo de Zion
 - Panel de staff con roles y permisos editables, historial y comentarios de los usuarios.
+- Sección de errores de la app, separada de las ideas y comentarios.
 
 ## Otras plataformas
 
